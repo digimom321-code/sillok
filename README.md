@@ -1,8 +1,8 @@
 <a href="https://digimom321-code.github.io/sillok/"><img src="assets/readme/sillok.jpg" width="100%" alt="實錄 실록 | Sillok — A workspace for legal practice"></a>
 
 <p align="center">
-  <strong><a href="https://digimom321-code.github.io/sillok/">실록 둘러보기 · Open demo</a></strong>
-  &nbsp; · &nbsp; <a href="#tour">화면 따라가기</a>
+  <strong><a href="https://digimom321-code.github.io/sillok/">실록 둘러보기 · Open demo</a></strong><br>
+  <a href="#tour">화면 따라가기</a>
   &nbsp; · &nbsp; <a href="#review">검증과 승인</a>
   &nbsp; · &nbsp; <a href="#english">English</a>
 </p>
@@ -144,4 +144,4 @@ This repository contains the self-contained demo with sample data and scripted r
 
 ---
 
-[실록 체험판](https://digimom321-code.github.io/sillok/)　·　[개발자 GitHub](https://github.com/digimom321-code)　·　[LinkedIn](https://www.linkedin.com/in/dr-eui-seok-kim-b736b49b/)　·　[Instagram](https://www.instagram.com/sillok.ide/)
+[체험판](https://digimom321-code.github.io/sillok/) · [GitHub](https://github.com/digimom321-code) · [LinkedIn](https://www.linkedin.com/in/dr-eui-seok-kim-b736b49b/) · [Instagram](https://www.instagram.com/sillok.ide/)
